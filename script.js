@@ -13,6 +13,7 @@ const tradeNameEl = document.getElementById('trade-name');
 const legalNameEl = document.getElementById('legal-name');
 const gstinDisplayEl = document.getElementById('gstin-display');
 const statusEl = document.getElementById('gst-status');
+const natureBusinessEl = document.getElementById('nature-business');
 const regDateEl = document.getElementById('reg-date');
 const taxpayerTypeEl = document.getElementById('taxpayer-type');
 const businessTypeEl = document.getElementById('business-type');
@@ -64,6 +65,8 @@ function displayResults(info) {
     const status = info.sts || 'Unknown';
     statusEl.textContent = status;
     statusEl.className = 'status-badge ' + (status.toLowerCase() === 'active' ? 'active' : 'inactive');
+
+    natureBusinessEl.textContent = (info.nba && info.nba.length > 0) ? info.nba.join(', ') : 'N/A';
 
     regDateEl.textContent = info.rgdt || 'N/A';
     taxpayerTypeEl.textContent = info.dty || 'N/A';
