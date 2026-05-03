@@ -1,0 +1,11 @@
+scratch/
+*.pdf
+.gemini/
+*.webp
+*.png
+*.resolved
+*.resolved.*
+metadata.json
+implementation_plan.md
+task.md
+walkthrough.md
